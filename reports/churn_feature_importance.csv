@@ -1,0 +1,13 @@
+feature,coefficient,absolute_importance
+recency_days,1.1969,1.1969
+tenure_months,-0.5253,0.5253
+categories,-0.4696,0.4696
+avg_rating,-0.3991,0.3991
+orders,-0.3784,0.3784
+return_rate,0.2337,0.2337
+support_tickets,0.2019,0.2019
+avg_discount,0.1123,0.1123
+avg_order_value,-0.1073,0.1073
+profit,0.0547,0.0547
+channels,0.0261,0.0261
+revenue,-0.0107,0.0107
